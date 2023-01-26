@@ -1,1 +1,1 @@
-Meeting #1 - January 25, 2023
+[Meeting #1 - January 25, 2023](https://github.com/JOBLOLI/BestTeam-soen341project2023/wiki/Meeting-%231)
