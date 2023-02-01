@@ -4,5 +4,5 @@
 * Length: 20 minutes
 * Details 
     * Discussed grading scheme for Sprint 1 
-    * Discussed potential technologies to use A
+    * Discussed potential technologies to use
     * Added names and roles to readme.md file
