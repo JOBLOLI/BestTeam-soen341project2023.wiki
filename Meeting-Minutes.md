@@ -4,3 +4,4 @@
 * [Meeting #4 - February 17, 2023](https://github.com/JOBLOLI/BestTeam-soen341project2023/wiki/Meeting-%234)
 * [Meeting #5 - February 21, 2023](https://github.com/JOBLOLI/BestTeam-soen341project2023/wiki/Meeting-%235)
 * [Meeting #6 - February 28, 2023](https://github.com/JOBLOLI/BestTeam-soen341project2023/wiki/Meeting-%236)
+* [Meeting #7 - March 7, 2023](https://github.com/JOBLOLI/BestTeam-soen341project2023/wiki/Meeting-%237)
