@@ -3,6 +3,6 @@
 **Prerequisite:** There should be a backend function grabbing from the database all job postings.  
 **Input:** None  
 **Expected Output:** Job Postings appear  
-**Observed Output:** Job Postings appear  
-**Verdict:** Passed  
+**Observed Output:** Job Postings appear, hardcoded at this time
+**Verdict:** Failed  
 **Comment:** Job Postings must exist in the database in order to successfully test this  
