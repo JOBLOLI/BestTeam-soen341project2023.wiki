@@ -1,5 +1,5 @@
 **Tested Requirement:** Job Postings appearing on Home Page  
-**Quick Description:** When opening the home page, the user should see the job postings on the website.  
+**Quick Description:** The user should see the job postings on the website when opening the home page.  
 **Prerequisite:** There should be a backend function grabbing from the database all job postings.  
 **Input:** None  
 **Expected Output:** Job Postings appear  
