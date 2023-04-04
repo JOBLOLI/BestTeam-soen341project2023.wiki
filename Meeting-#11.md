@@ -1,1 +1,7 @@
-asd
+* Date: April 4, 2023
+* Attendees: Henry Li, Saikou Diallo, William Picard, Stefan Nechita, Michael Dickson
+* Length: 20 minutes
+* Details 
+    * Discussed grading scheme for Sprint 1 
+    * Discussed potential technologies to use
+    * Added names and roles to readme.md file
